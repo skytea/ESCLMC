@@ -1,0 +1,15 @@
+-r ../code/requirements.txt
+SimpleITK==2.3.1
+pyradiomics==3.1.0
+scipy==1.13.1
+PyWavelets==1.6.0
+scikit-image==0.24.0
+trimesh==3.23.5
+--only-binary=python-gdcm,pydicom,dicom2nifti,pyradiomics
+nnunetv2==2.5.1
+acvl-utils==0.2
+dynamic-network-architectures==0.3.1
+dicom2nifti==2.5.1
+pydicom==2.4.4
+python-gdcm==3.0.24.1
+blosc2==2.7.1

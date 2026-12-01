@@ -1,0 +1,46 @@
+{
+  "seed": 42,
+  "external_test_manifest": null,
+  "data": {
+    "manifest": "private_data/development/manifest.json",
+    "splits": null,
+    "prepared": "private_data/prepared"
+  },
+  "pretrained_dir": "weights/backbones",
+  "initialize_pretrained": true,
+  "model": {
+    "freeze_backbones": true,
+    "embedding_dim": 256,
+    "dropout": 0.2,
+    "gradient_checkpointing": false,
+    "backbone_batch_slices": 16
+  },
+  "input": {
+    "max_slices_per_patient": 16,
+    "slice_drop_ratio": 0.1,
+    "mask_method": "random_mask",
+    "random_mask_size": 2,
+    "random_mask_number": 0,
+    "random_mask_flip": false,
+    "noise_strength": 0,
+    "radio_keep_probability": 0.9
+  },
+  "training": {
+    "skip_inactive_prototype_updates": true,
+    "learning_rate": 0.00005,
+    "weight_decay": 0.00001,
+    "max_epochs": 100,
+    "min_epochs": 20,
+    "patience": 10,
+    "early_stop_min_delta": 0.001,
+    "lr_patience": 8,
+    "lr_factor": 0.5,
+    "min_learning_rate": 0.00001,
+    "batch_patients": 4,
+    "batch_slice_budget": 64,
+    "workers": 4,
+    "keep_last": false,
+    "log_every_batches": 10,
+    "device": "cuda"
+  }
+}
